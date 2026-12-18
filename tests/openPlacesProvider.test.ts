@@ -7,12 +7,13 @@ const mockedAxios = axios as jest.Mocked<typeof axios>;
 describe('OpenPlacesProvider', () => {
   const previousEnabled = process.env.OPEN_PLACES_ENABLED;
   const previousKey = process.env.OPEN_PLACES_API_KEY;
-  const provider = new OpenPlacesProvider();
+  let provider: OpenPlacesProvider;
 
   beforeEach(() => {
     jest.clearAllMocks();
     process.env.OPEN_PLACES_ENABLED = 'true';
     process.env.OPEN_PLACES_API_KEY = 'test-open-places-key';
+    provider = new OpenPlacesProvider();
   });
 
   afterAll(() => {
