@@ -148,8 +148,8 @@ export class OpenPlacesProvider implements BusinessProspectingProvider {
       phone: place.phone,
       website: place.website,
       description: typeof place.confidence === 'number'
-        ? `Fonte Overture/Open Places; confianca do registro: ${place.confidence.toFixed(2)}.`
-        : 'Fonte Overture/Open Places.',
+        ? `Fonte Open Places/Overture; confianca do registro: ${place.confidence.toFixed(2)}. © OpenStreetMap contributors, Overture Maps Foundation.`
+        : 'Fonte Open Places/Overture. © OpenStreetMap contributors, Overture Maps Foundation.',
     };
   }
 }
